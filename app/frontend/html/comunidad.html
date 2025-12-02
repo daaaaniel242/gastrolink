@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="../../img/menu/logo.png" sizes="16x16">
+    <link rel="stylesheet" href="../css/comunidad.css">
+    <title>Comunidad</title>
+</head>
+
+<body>
+    <!-- Menu component -->
+    <div id="menu-container"></div>
+
+    <main>
+        <!-- Banner -->
+        <div class="banner">
+            <img src="../../img/web/hero_comunidad.webp" alt="Comunidad">
+        </div>
+
+        <!-- Pestañas -->
+        <div class="container">
+            <div class="tabs">
+                <div class="tab active" onclick="fetchMiembros('cocinero')">Cocineros</div>
+                <div class="tab" onclick="fetchMiembros('camarero')">Camareros</div>
+            </div>
+        </div>
+
+        <!-- Sección de Miembros -->
+        <section class="members-section">
+            <div class="container">
+                <div class="members-grid"></div>
+
+                <!-- Paginación -->
+                <div class="pagination">
+                    <a href="#" class="arrow">←</a>
+                    <a href="#" class="active">1</a>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#">4</a>
+                    <a href="#" class="arrow">→</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer component -->
+    <div id="footer-container"></div>
+
+    <!-- JavaScript -->
+    <script src="../js/cargamenuyfooter.js"></script>
+    <script src="../js/comunidad.js"></script>
+</body>
+</html>
